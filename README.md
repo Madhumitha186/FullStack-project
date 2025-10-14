@@ -1,0 +1,1 @@
+A Bakery Management System is an application that helps bakery owners manage daily activities like inventory tracking, order management, sales records, billing, and customer management using a digital platform.
